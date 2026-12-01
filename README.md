@@ -52,9 +52,9 @@ One `COMP` with 8 vertical sliders ("knobs") and 8 pads, laid out like a hardwar
 
   4. Move/press controls on your hardware once so they register in the CHOP, then select them from the dropdowns on the **Knobs** or **Pads** pages.
   
-  ![VAL Pad & Knob Controller Preview](parameters.jpg)
+  ![VAL Pad & Knob Controller Preview](knobs.jpg)
   
-
+  ![VAL Pad & Knob Controller Preview](pads.png)
 
 ---
 
